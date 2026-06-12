@@ -1,0 +1,8 @@
+.config/
+sample_data/
+val2017/
+annotations/
+*.zip
+*.pt
+__pycache__/
+.ipynb_checkpoints/
