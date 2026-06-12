@@ -82,5 +82,4 @@ interface = gr.Interface(
 )
 
 if __name__ == "__main__":
-    # Calibrated to listen safely on standard cloud containers like Hugging Face Spaces
-    interface.launch(server_name="0.0.0.0", server_port=7860)
+    interface.launch(share=True)
