@@ -1,0 +1,51 @@
+image,objects_detected,objects,ground_truth,label_match_rate,caption
+000000301061.jpg,2,"person, elephant","truck, person, elephant",66.67,a man is standing next to a truck with a baby elephant
+000000261982.jpg,3,"car, person, skateboard","car, person, skateboard",100.0,a man riding a skateboard down a street
+000000273760.jpg,2,"person, tennis racket","person, tennis racket",100.0,a man holding a tennis racket
+000000248400.jpg,3,"pizza, bowl, person","bowl, pizza, person, potted plant",75.0,a pizza box with writing
+000000382030.jpg,1,cat,"dining table, umbrella, sports ball, potted plant",0.0,a pair of flip flops
+000000405691.jpg,8,"dining table, orange, bowl, sandwich, fork, cup, wine glass, bottle","vase, dining table, potted plant, bowl, spoon, fork, wine glass, bottle",62.5,a table with a bunch of flowers and a bottle of wine
+000000029596.jpg,4,"chair, tv, dining table, couch","chair, vase, dining table, potted plant, couch, tv, cup, book",50.0,a living room with a couch and a television
+000000076547.jpg,6,"backpack, train, bicycle, person, laptop, bench","chair, dining table, backpack, train, tie, bicycle, person, laptop, traffic light, bench",60.0,a man sitting at a table in a train station
+000000056344.jpg,4,"tv, mouse, keyboard, cell phone","cell phone, tv, keyboard, mouse, remote",80.0,"a desk with a computer, a phone, and a laptop"
+000000080274.jpg,1,elephant,elephant,100.0,two elephants in a zoo
+000000263474.jpg,1,toilet,toilet,100.0,a toilet with a colorful patch on the seat
+000000384350.jpg,2,"truck, airplane",airplane,100.0,a plane on the tar
+000000038829.jpg,3,"motorcycle, bicycle, person","motorcycle, bicycle, backpack, person",75.0,a man riding a green bike down a street
+000000287545.jpg,1,giraffe,giraffe,100.0,a gife standing next to a baby gife
+000000365642.jpg,4,"truck, toilet, car, person","toilet, car, person",100.0,a woman sitting on a toilet on a city street
+000000525286.jpg,2,"clock, donut",clock,100.0,a clock on a wall in a building
+000000554595.jpg,2,"surfboard, person","surfboard, person",100.0,a man laying on the beach
+000000023272.jpg,2,"car, cat","car, cat",100.0,a cat sitting on the hood of a car
+000000363207.jpg,5,"cake, dining table, wine glass, cup, person","cake, dining table, bowl, wine glass, person",80.0,a couple cutting a cake
+000000555005.jpg,3,"bed, vase, person","bed, dog, book",33.33,a dog sleeping on a bed with a blanket
+000000190637.jpg,4,"couch, bed, remote, person","bed, remote, person",100.0,a baby laying on a bed with a remote control
+000000100274.jpg,2,"car, train","truck, car, train",66.67,a train on the tracks
+000000375430.jpg,2,"chair, sandwich","chair, bowl, dining table",33.33,a stack of pancakes
+000000357501.jpg,0,,scissors,0.0,a pair of scissors
+000000183049.jpg,1,book,"clock, book",50.0,a bookshel with a bunch of books on it
+000000149622.jpg,1,bird,bird,100.0,two owls sitting on a tree branch
+000000484978.jpg,4,"dining table, wine glass, cup, person","dining table, bowl, spoon, fork, cup, person, knife",42.86,a woman sitting at a table with a plate of food
+000000185250.jpg,4,"dog, frisbee, person, sports ball","dog, frisbee, person",100.0,a man and a dog playing frng with a fr frc
+000000433774.jpg,2,"parking meter, traffic light","parking meter, traffic light, car",66.67,a parking meter on the side of the road
+000000012667.jpg,2,"banana, remote",banana,100.0,a banana on a telephone receiver on a desk
+000000363188.jpg,1,person,"cell phone, backpack, car, person, bottle",20.0,a group of people walking down a street
+000000007818.jpg,5,"chair, vase, potted plant, book, bottle","chair, vase, dining table, fork, wine glass, knife",33.33,a vase with flowers
+000000054654.jpg,3,"bottle, oven, person","oven, person",100.0,a woman in a kitchen preparing food
+000000425925.jpg,5,"clock, umbrella, car, person, truck","bottle, clock, car, person",75.0,a street with a clock tower and a sign
+000000429761.jpg,2,"person, tennis racket","person, tennis racket",100.0,two tennis players on a tennis court
+000000319935.jpg,5,"chair, dining table, potted plant, couch, tv","chair, bed, dining table, potted plant, couch, tv, book",71.43,a bedroom with a large bed and a couch
+000000017436.jpg,3,"sports ball, person, bench","person, bench",100.0,a man sitting on a bench
+000000440171.jpg,2,"elephant, person","person, elephant",100.0,a man riding an elephant
+000000153568.jpg,1,stop sign,stop sign,100.0,a stop sign with graffiti written on it
+000000262440.jpg,3,"bottle, toilet, sink","bottle, toilet, sink",100.0,a bathroom with a sink and a toilet
+000000478862.jpg,2,"airplane, person","airplane, person",100.0,a plane on the ground
+000000394275.jpg,2,"bus, person","bus, person",100.0,a green bus
+000000402473.jpg,1,cat,cat,100.0,two cats laying on top of a white sink
+000000323151.jpg,4,"dining table, pizza, bowl, cup","chair, pizza, dining table, bowl, cup",80.0,a pizza on a plate
+000000462728.jpg,2,"dog, person","surfboard, dog, person",66.67,a dog is riding a surfboard in the ocean
+000000009914.jpg,4,"bowl, sandwich, cup, knife","dining table, bowl, sandwich, hot dog, knife",60.0,a plate of food with a sandwich and a salad
+000000177893.jpg,2,"car, bus","car, bus",100.0,a red and white bus
+000000368038.jpg,1,train,train,100.0,a red and yellow train car
+000000489842.jpg,2,"tie, person","tie, vase, person",66.67,a group of children
+000000397279.jpg,2,"person, tennis racket","person, tennis racket",100.0,a man playing tennis
